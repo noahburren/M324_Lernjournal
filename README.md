@@ -5,6 +5,7 @@ In diesem Repository dokumentiere und reflektiere ich meinen Lernprozess im Modu
 ## Einträge
 
 - [Woche 1 – DevOps-Kultur und Zusammenarbeit](Woche_1.md)
+- [Woche 2 – DevOps-Prinzipien und Entwicklungsprozesse](Woche_2.md)
 
 ## Aufbau der Reflexionen
 
