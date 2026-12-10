@@ -1,5 +1,31 @@
 # M324 – Lernjournal
 
+# Reflexion Woche 3
+
+## Aktivitäten und Tätigkeiten
+
+In dieser Woche beschäftigten wir uns mit Continuous Integration (CI), Branching-Strategien und Semantic Versioning. Dabei untersuchten wir, wie automatisierte Pipelines funktionieren und welche Vorteile sie für die Zusammenarbeit in einem Entwicklungsteam bieten.
+
+Für unser Biketouren-Projekt erarbeiteten wir ausserdem eine eigene Branching-Strategie auf Basis von GitHub Flow. Wir legten Regeln für Branches, Commits und Pull Requests fest und dokumentierten diese gemeinsam. Die Theorie zu Continuous Integration teilten wir innerhalb der Gruppe auf und führten die einzelnen Beiträge anschliessend zusammen.
+
+## Learnings
+
+Besonders interessant fand ich, wie wichtig Continuous Integration für die frühzeitige Erkennung von Fehlern ist. Durch automatisierte Builds und Tests können Probleme bereits bei einem Pull Request erkannt werden, bevor Änderungen in den Hauptbranch gelangen.
+
+Ausserdem wurde mir klar, dass eine Branching-Strategie nicht unnötig kompliziert sein muss. Für unser Projekt reicht ein einfacher GitHub Flow mit einem stabilen `main`-Branch und temporären Feature-Branches aus. Wichtig ist vor allem, dass sich alle Teammitglieder an dieselben Regeln halten.
+
+## Bezug zur Praxis
+
+In meinem Lehrbetrieb arbeite ich bereits mit Branches, Pull Requests und automatisierten Pipelines. Deshalb waren mir viele der technischen Abläufe schon bekannt. Durch die Theorie konnte ich jedoch besser verstehen, weshalb diese Prozesse so aufgebaut sind und welche Probleme dadurch verhindert werden.
+
+Besonders den Zusammenhang zwischen kleinen Änderungen, regelmässiger Integration und schnellem Feedback finde ich wichtig. Diese Prinzipien möchte ich auch in unserem Biketouren-Projekt anwenden.
+
+## Selbstreflexion
+
+Positiv fand ich, dass wir unsere theoretischen Aufgaben innerhalb der Gruppe aufteilen und die Ergebnisse anschliessend zusammenführen konnten. Auch die Entscheidung für eine einfache Branching-Strategie halte ich für sinnvoll, da wir dadurch klare Regeln haben, ohne unseren Arbeitsprozess unnötig kompliziert zu gestalten.
+
+Für die nächsten Wochen möchte ich deshalb darauf achten, dass wir unsere definierten Arbeitsprozesse auch konsequent verwenden. Insbesondere möchte ich, dass wir Pull Requests, Reviews und automatisierte Tests nicht nur dokumentieren, sondern tatsächlich in unseren Entwicklungsalltag integrieren.
+
 # Reflexion Woche 2
 ## Aktivitäten und Tätigkeiten
 In dieser Woche beschäftigten wir uns mit CALMS, The Three Ways, dem Software Development Life Cycle und dem DevOps Lifecycle. Ausserdem befassten wir uns mit dem MVP und überlegten, wie wir die theoretischen Konzepte auf unser Biketouren-Projekt übertragen können.
