@@ -1,5 +1,29 @@
 # M324 – Lernjournal
 
+# Reflexion Woche 4
+
+## Aktivitäten und Tätigkeiten
+
+In dieser Woche begannen wir mit der praktischen Umsetzung unseres Biketouren-Projekts. Wir unterteilten die erste Story zur Einrichtung der Entwicklungsumgebung in mehrere Teilaufgaben und verteilten diese möglichst gleichmässig innerhalb der Gruppe.
+
+Meine Aufgabe bestand darin, den Bike-Service mit Spring Boot und Maven aufzusetzen. Die anderen Teammitglieder kümmerten sich um den Tour-Service, die Datenbanken, die Docker-Konfiguration sowie die Kommunikation zwischen den Services. Dabei wendeten wir unsere zuvor definierte Branching-Strategie mit Feature-Branches und Pull Requests an.
+
+## Learnings
+
+Mir wurde bewusst, dass eine faire Aufgabenverteilung nicht automatisch bedeutet, dass alle Teammitglieder gleichzeitig arbeiten können. Viele unserer Teilaufgaben waren stark voneinander abhängig, weshalb teilweise gewartet werden musste, bis eine andere Aufgabe abgeschlossen war.
+
+Es ist deshalb wichtig, bereits bei der Planung einer Story auf solche Abhängigkeiten zu achten und Aufgaben möglichst unabhängig voneinander zu gestalten.
+
+## Bezug zur Praxis
+
+Auch in meinem Lehrbetrieb gibt es Abhängigkeiten zwischen verschiedenen Aufgaben und Entwicklern. Besonders im Zusammenhang mit dem DevOps-Prinzip des Flow wurde mir bewusst, wie wichtig es ist, Wartezeiten zu reduzieren und den gesamten Entwicklungsprozess zu betrachten.
+
+## Selbstreflexion
+
+Positiv fand ich, dass wir die erste Story fair aufteilen konnten und jedes Teammitglied einen Beitrag zur Umsetzung leistete. Die Zusammenarbeit und die schrittweise Umsetzung funktionierten grundsätzlich gut.
+
+Weniger optimal waren die entstandenen Wartezeiten aufgrund der technischen Abhängigkeiten. Bei zukünftigen Stories möchte ich deshalb bereits bei der Aufgabenverteilung stärker darauf achten, welche Arbeiten parallel durchgeführt werden können, damit wir als Gruppe effizienter vorankommen.
+
 # Reflexion Woche 3
 
 ## Aktivitäten und Tätigkeiten
